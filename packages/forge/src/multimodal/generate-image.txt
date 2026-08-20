@@ -1,0 +1,1 @@
+Generate an image from a text prompt using an image generation model (default dall-e-3). Saves the image to disk (default media_<timestamp>.<ext>) and attaches it to the session. Supports png, jpeg, and webp output formats.

@@ -1,0 +1,1 @@
+Embed text into a vector embedding using an embedding model (default text-embedding-3-small). Returns the vector dimensions, a preview, and a deterministic hash. Use for semantic similarity, deduplication, or indexing content into the session memory store.

@@ -1,0 +1,77 @@
+{
+  "$schema": "https://forge.ai/theme.json",
+  "defs": {
+    "forgeBlue": "#6C9EFF",
+    "forgeViolet": "#A78BFA",
+    "forgeEmerald": "#34D399",
+    "forgeAmber": "#FBBF24",
+    "forgeRed": "#F87171",
+    "forgeGray500": "#6B7280",
+    "forgeGray900": "#111827",
+    "forgeGray800": "#1F2937",
+    "forgeGray50": "#F9FAFB",
+    "forgeGray300": "#D1D5DB",
+    "forgeGray700": "#374151"
+  },
+  "theme": {
+    "primary": {
+      "dark": "forgeBlue",
+      "light": "#2563EB"
+    },
+    "secondary": {
+      "dark": "forgeViolet",
+      "light": "#7C3AED"
+    },
+    "accent": {
+      "dark": "forgeBlue",
+      "light": "#3B82F6"
+    },
+    "error": {
+      "dark": "forgeRed",
+      "light": "#DC2626"
+    },
+    "warning": {
+      "dark": "forgeAmber",
+      "light": "#D97706"
+    },
+    "success": {
+      "dark": "forgeEmerald",
+      "light": "#059669"
+    },
+    "info": {
+      "dark": "forgeBlue",
+      "light": "#2563EB"
+    },
+    "text": {
+      "dark": "forgeGray50",
+      "light": "forgeGray900"
+    },
+    "muted": {
+      "dark": "forgeGray500",
+      "light": "forgeGray500"
+    },
+    "surface": {
+      "dark": "forgeGray900",
+      "light": "#FFFFFF"
+    },
+    "border": {
+      "dark": "forgeGray800",
+      "light": "forgeGray300"
+    },
+    "selection": {
+      "dark": "forgeGray700",
+      "light": "#DBEAFE"
+    }
+  },
+  "syntax": {
+    "keyword": "forgeViolet",
+    "string": "forgeEmerald",
+    "number": "forgeAmber",
+    "comment": "forgeGray500",
+    "function": "forgeBlue",
+    "type": "forgeViolet",
+    "variable": "forgeGray50",
+    "operator": "forgeGray300",
+    "punctuation": "forgeGray500"
+  }
+}
